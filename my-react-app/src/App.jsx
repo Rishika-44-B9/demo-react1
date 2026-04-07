@@ -4,7 +4,8 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import {Demo} from './component/Demo'
 import { Rishika } from './component/Rishika'
-
+import {Arrow} from './component/Arrow'
+import {State} from './component/State'
 function App() {
  
     const name ="Rishika";
@@ -47,6 +48,9 @@ function App() {
       <Example></Example>
       <Demo></Demo>
     <Rishika></Rishika>
+    <Arrow></Arrow>
+    <State></State>
+    
     
     </div>
   )
@@ -58,3 +62,6 @@ function Example(){
     <button>click ok</button>
   )
 }
+
+  <h1> example of Arrow function</h1>
+
