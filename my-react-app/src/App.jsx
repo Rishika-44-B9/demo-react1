@@ -5,11 +5,13 @@ import './App.css'
 import {Demo} from './component/Demo'
 import { Rishika } from './component/Rishika'
 import {Arrow} from './component/Arrow'
-import {State} from './component/State'
+import Hook from './component/Hook'
+import Toggle from './component/Toggle'
+
 function App() {
  
-    const name ="Rishika";
-    let x=10;
+   const name ="Rishika";
+   let x=10;
     let y=20;
     var a=45;
     var b=44;
@@ -50,6 +52,8 @@ function App() {
     <Rishika></Rishika>
     <Arrow></Arrow>
     <State></State>
+    <Hook></Hook>
+    <Toggle></Toggle>
     
     
     </div>
